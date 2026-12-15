@@ -89,6 +89,16 @@ append_event(
 print(verify_ledger_file("audit/ledger.jsonl"))
 ```
 
+## Enterprise defense layer
+
+[`enterprise/`](enterprise/) adds the spec-first enterprise layer built on the same core rule (prompt text is data, not authority): a hot-seat intake that turns text into a deterministic, hash-chained packet, JSON schemas for verdict packets and ledger events, red-team fixtures, and validators.
+
+```bash
+cd enterprise
+PYTHONPATH=src python -m pytest -q tests
+PYTHONPATH=src python tools/demo_enterprise_intake.py
+```
+
 ## Status
 
 Public v0.1 seed release.

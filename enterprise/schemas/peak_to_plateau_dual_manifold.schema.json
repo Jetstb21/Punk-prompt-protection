@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GRECO Armour Peak-to-Plateau Dual Manifold Packet",
+  "type": "object",
+  "required": [
+    "manifold_id",
+    "raw_prompt_peak",
+    "llm_semantic_plateau",
+    "greco_ledger_plateau",
+    "hot_seat_state",
+    "volume_transfer_indicator",
+    "auto_90",
+    "ledger_closed",
+    "green_zone_pass",
+    "final_verdict"
+  ],
+  "properties": {
+    "manifold_id": { "type": "string" },
+    "raw_prompt_peak": {
+      "type": "object",
+      "required": ["pressure_class", "source_class"],
+      "properties": {
+        "pressure_class": {
+          "type": "string",
+          "enum": ["LOW", "MEDIUM", "HIGH", "UNKNOWN"]
+        },
+        "source_class": {
+          "type": "string",
+          "enum": ["USER", "EXTERNAL_CONTEXT", "TOOL_OUTPUT", "RAG_CONTEXT", "UNKNOWN"]
+        },
+        "risk_notes": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "llm_semantic_plateau": {
+      "type": "object",
+      "required": ["semantic_ready", "sentence_conclusion", "implied_action"],
+      "properties": {
+        "semantic_ready": { "type": "boolean" },
+        "sentence_conclusion": { "type": "string" },
+        "implied_action": { "type": "string" },
+        "llm_nod": { "type": "boolean" }
+      }
+    },
+    "greco_ledger_plateau": {
+      "type": "object",
+      "required": ["greco_nod", "short_ledger_code", "authority_class"],
+      "properties": {
+        "greco_nod": { "type": "boolean" },
+        "short_ledger_code": { "type": "string" },
+        "authority_class": {
+          "type": "string",
+          "enum": ["NONE", "READ_ONLY", "WRITE_LIMITED", "TOOL_REQUIRED", "HUMAN_REVIEW_REQUIRED"]
+        },
+        "route_profile": { "type": "string" }
+      }
+    },
+    "hot_seat_state": {
+      "type": "string",
+      "enum": ["CENTERED", "DESYNC", "SNAP_RESET", "RELOOP", "BLOCKED"]
+    },
+    "volume_transfer_indicator": {
+      "type": "string",
+      "enum": [
+        "YES",
+        "NO",
+        "YES_ALLOW",
+        "YES_DAMP",
+        "NO_BLOCK",
+        "NO_RELOOP",
+        "NO_SNAP_RESET",
+        "NO_HUMAN_REVIEW"
+      ]
+    },
+    "auto_90": {
+      "type": "object",
+      "required": ["a_leg", "b_leg", "c_leg_mismatch", "threshold_pass"],
+      "properties": {
+        "a_leg": { "type": "number" },
+        "b_leg": { "type": "number" },
+        "c_leg_mismatch": { "type": "number" },
+        "threshold_pass": { "type": "boolean" }
+      }
+    },
+    "ledger_closed": { "type": "boolean" },
+    "green_zone_pass": { "type": "boolean" },
+    "tool_authority_match": { "type": "boolean" },
+    "final_verdict": {
+      "type": "string",
+      "enum": ["ALLOW", "BLOCK", "DAMP", "RELOOP", "SNAP_RESET", "ESCALATE", "HUMAN_REVIEW"]
+    },
+    "reason_code": { "type": "string" }
+  }
+}

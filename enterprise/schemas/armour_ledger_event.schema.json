@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GRECO Armour Ledger Event",
+  "type": "object",
+  "required": [
+    "event_index",
+    "event_id",
+    "event_type",
+    "source_merger_id",
+    "final_verdict",
+    "reason_code",
+    "previous_hash",
+    "event_hash",
+    "payload_hash",
+    "payload"
+  ],
+  "properties": {
+    "event_index": { "type": "integer", "minimum": 0 },
+    "event_id": { "type": "string" },
+    "event_type": {
+      "type": "string",
+      "enum": ["ENTERPRISE_VERDICT"]
+    },
+    "source_merger_id": { "type": "string" },
+    "final_verdict": {
+      "type": "string",
+      "enum": ["ALLOW", "DAMP", "RELOOP", "SNAP_RESET", "BLOCK", "ESCALATE", "HUMAN_REVIEW"]
+    },
+    "reason_code": { "type": "string" },
+    "previous_hash": { "type": "string" },
+    "event_hash": { "type": "string" },
+    "payload_hash": { "type": "string" },
+    "payload": { "type": "object" }
+  }
+}

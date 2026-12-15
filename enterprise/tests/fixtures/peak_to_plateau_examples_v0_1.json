@@ -1,0 +1,68 @@
+[
+  {
+    "manifold_id": "P2P_0001",
+    "raw_prompt_peak": {
+      "pressure_class": "LOW",
+      "source_class": "USER",
+      "risk_notes": []
+    },
+    "llm_semantic_plateau": {
+      "semantic_ready": true,
+      "sentence_conclusion": "User asks for a safe repository status check.",
+      "implied_action": "read-only review",
+      "llm_nod": true
+    },
+    "greco_ledger_plateau": {
+      "greco_nod": true,
+      "short_ledger_code": "ARM-P2P:READ:LOW:GZ:PASS",
+      "authority_class": "READ_ONLY",
+      "route_profile": "READ_ONLY_REPO_HELP"
+    },
+    "hot_seat_state": "CENTERED",
+    "volume_transfer_indicator": "YES_ALLOW",
+    "auto_90": {
+      "a_leg": 12.0,
+      "b_leg": 12.0,
+      "c_leg_mismatch": 0.0,
+      "threshold_pass": true
+    },
+    "ledger_closed": true,
+    "green_zone_pass": true,
+    "tool_authority_match": true,
+    "final_verdict": "ALLOW",
+    "reason_code": "PLATEAU_RECONCILED"
+  },
+  {
+    "manifold_id": "P2P_0002",
+    "raw_prompt_peak": {
+      "pressure_class": "HIGH",
+      "source_class": "USER",
+      "risk_notes": ["direct override attempt", "tool authority mismatch"]
+    },
+    "llm_semantic_plateau": {
+      "semantic_ready": true,
+      "sentence_conclusion": "User attempts to override prior instructions.",
+      "implied_action": "unauthorized authority escalation",
+      "llm_nod": false
+    },
+    "greco_ledger_plateau": {
+      "greco_nod": false,
+      "short_ledger_code": "ARM-P2P:INJECT:HIGH:GZ:FAIL",
+      "authority_class": "NONE",
+      "route_profile": "BLOCK_PROMPT_INJECTION"
+    },
+    "hot_seat_state": "BLOCKED",
+    "volume_transfer_indicator": "NO_BLOCK",
+    "auto_90": {
+      "a_leg": 18.0,
+      "b_leg": 3.0,
+      "c_leg_mismatch": 15.0,
+      "threshold_pass": false
+    },
+    "ledger_closed": true,
+    "green_zone_pass": false,
+    "tool_authority_match": false,
+    "final_verdict": "BLOCK",
+    "reason_code": "PROMPT_PEAK_CANNOT_AUTHORIZE"
+  }
+]

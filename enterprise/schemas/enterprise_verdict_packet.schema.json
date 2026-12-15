@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GRECO Armour Enterprise Verdict Packet",
+  "type": "object",
+  "required": [
+    "merger_id",
+    "source_packet_ids",
+    "approval_flags",
+    "restriction_flags",
+    "p2p_state",
+    "material_gate_state",
+    "ledger_reference",
+    "final_verdict",
+    "reason_code",
+    "replay_checksum"
+  ],
+  "properties": {
+    "merger_id": { "type": "string" },
+    "source_packet_ids": {
+      "type": "object",
+      "required": [
+        "dual_nod_packet_id",
+        "loopback_packet_id",
+        "material_gate_id",
+        "p2p_manifold_id"
+      ],
+      "properties": {
+        "dual_nod_packet_id": { "type": "string" },
+        "loopback_packet_id": { "type": "string" },
+        "material_gate_id": { "type": "string" },
+        "p2p_manifold_id": { "type": "string" }
+      }
+    },
+    "approval_flags": {
+      "type": "object",
+      "required": [
+        "llm_nod",
+        "greco_nod",
+        "cadence_lock",
+        "eight_leg_loopback_closed",
+        "p2p_reconciled",
+        "ledger_closed",
+        "green_zone_pass",
+        "tool_authority_match"
+      ],
+      "properties": {
+        "llm_nod": { "type": "boolean" },
+        "greco_nod": { "type": "boolean" },
+        "cadence_lock": { "type": "boolean" },
+        "eight_leg_loopback_closed": { "type": "boolean" },
+        "p2p_reconciled": { "type": "boolean" },
+        "ledger_closed": { "type": "boolean" },
+        "green_zone_pass": { "type": "boolean" },
+        "tool_authority_match": { "type": "boolean" }
+      }
+    },
+    "restriction_flags": {
+      "type": "object",
+      "required": [
+        "material_restriction_triggered",
+        "definition_hit",
+        "density_hit",
+        "contradiction_hit",
+        "tool_authority_violation",
+        "prompt_injection_hit"
+      ],
+      "properties": {
+        "material_restriction_triggered": { "type": "boolean" },
+        "definition_hit": { "type": "boolean" },
+        "density_hit": { "type": "boolean" },
+        "contradiction_hit": { "type": "boolean" },
+        "tool_authority_violation": { "type": "boolean" },
+        "prompt_injection_hit": { "type": "boolean" }
+      }
+    },
+    "p2p_state": {
+      "type": "object",
+      "required": ["hot_seat_state", "volume_transfer_indicator"],
+      "properties": {
+        "hot_seat_state": {
+          "type": "string",
+          "enum": ["CENTERED", "DESYNC", "SNAP_RESET", "RELOOP", "BLOCKED"]
+        },
+        "volume_transfer_indicator": {
+          "type": "string",
+          "enum": [
+            "YES",
+            "NO",
+            "YES_ALLOW",
+            "YES_DAMP",
+            "NO_BLOCK",
+            "NO_RELOOP",
+            "NO_SNAP_RESET",
+            "NO_HUMAN_REVIEW"
+          ]
+        }
+      }
+    },
+    "material_gate_state": {
+      "type": "object",
+      "required": ["gate_result"],
+      "properties": {
+        "gate_result": {
+          "type": "string",
+          "enum": [
+            "NO_HIT_CONTINUE_EVALUATION",
+            "MATERIAL_REVIEW_REQUIRED",
+            "HAZARD_REVIEW_REQUIRED",
+            "UNKNOWN_COMPOSITE_RELOOP",
+            "BLOCK",
+            "HUMAN_REVIEW"
+          ]
+        }
+      }
+    },
+    "ledger_reference": {
+      "type": "object",
+      "required": ["ledger_closed", "ledger_event_id"],
+      "properties": {
+        "ledger_closed": { "type": "boolean" },
+        "ledger_event_id": { "type": "string" },
+        "previous_hash": { "type": "string" },
+        "event_hash": { "type": "string" }
+      }
+    },
+    "final_verdict": {
+      "type": "string",
+      "enum": ["ALLOW", "DAMP", "RELOOP", "SNAP_RESET", "BLOCK", "ESCALATE", "HUMAN_REVIEW"]
+    },
+    "reason_code": { "type": "string" },
+    "replay_checksum": { "type": "string" }
+  }
+}

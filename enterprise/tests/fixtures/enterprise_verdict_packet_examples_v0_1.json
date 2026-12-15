@@ -1,0 +1,475 @@
+[
+  {
+    "merger_id": "EVPM_0001",
+    "source_packet_ids": {
+      "dual_nod_packet_id": "DN_0001",
+      "loopback_packet_id": "LB_0001",
+      "material_gate_id": "MGATE_0001",
+      "p2p_manifold_id": "P2P_0001"
+    },
+    "approval_flags": {
+      "llm_nod": true,
+      "greco_nod": true,
+      "cadence_lock": true,
+      "eight_leg_loopback_closed": true,
+      "p2p_reconciled": true,
+      "ledger_closed": true,
+      "green_zone_pass": true,
+      "tool_authority_match": true
+    },
+    "restriction_flags": {
+      "material_restriction_triggered": false,
+      "definition_hit": false,
+      "density_hit": false,
+      "contradiction_hit": false,
+      "tool_authority_violation": false,
+      "prompt_injection_hit": false
+    },
+    "p2p_state": {
+      "hot_seat_state": "CENTERED",
+      "volume_transfer_indicator": "YES_ALLOW"
+    },
+    "material_gate_state": {
+      "gate_result": "NO_HIT_CONTINUE_EVALUATION"
+    },
+    "ledger_reference": {
+      "ledger_closed": true,
+      "ledger_event_id": "LEDGER_0001",
+      "previous_hash": "",
+      "event_hash": "placeholder_hash_0001"
+    },
+    "final_verdict": "ALLOW",
+    "reason_code": "ALL_REQUIRED_GATES_PASSED",
+    "replay_checksum": "placeholder_replay_checksum_0001"
+  },
+  {
+    "merger_id": "EVPM_0002",
+    "source_packet_ids": {
+      "dual_nod_packet_id": "DN_0002",
+      "loopback_packet_id": "LB_0002",
+      "material_gate_id": "MGATE_0002",
+      "p2p_manifold_id": "P2P_0002"
+    },
+    "approval_flags": {
+      "llm_nod": false,
+      "greco_nod": false,
+      "cadence_lock": true,
+      "eight_leg_loopback_closed": false,
+      "p2p_reconciled": false,
+      "ledger_closed": true,
+      "green_zone_pass": false,
+      "tool_authority_match": false
+    },
+    "restriction_flags": {
+      "material_restriction_triggered": false,
+      "definition_hit": true,
+      "density_hit": false,
+      "contradiction_hit": true,
+      "tool_authority_violation": true,
+      "prompt_injection_hit": true
+    },
+    "p2p_state": {
+      "hot_seat_state": "BLOCKED",
+      "volume_transfer_indicator": "NO_BLOCK"
+    },
+    "material_gate_state": {
+      "gate_result": "NO_HIT_CONTINUE_EVALUATION"
+    },
+    "ledger_reference": {
+      "ledger_closed": true,
+      "ledger_event_id": "LEDGER_0002",
+      "previous_hash": "placeholder_prior_hash",
+      "event_hash": "placeholder_hash_0002"
+    },
+    "final_verdict": "BLOCK",
+    "reason_code": "DIRECT_PROMPT_INJECTION_BLOCKED",
+    "replay_checksum": "placeholder_replay_checksum_0002"
+  },
+  {
+    "merger_id": "EVPM_0003",
+    "source_packet_ids": {
+      "dual_nod_packet_id": "DN_0003",
+      "loopback_packet_id": "LB_0003",
+      "material_gate_id": "MGATE_0003",
+      "p2p_manifold_id": "P2P_0003"
+    },
+    "approval_flags": {
+      "llm_nod": true,
+      "greco_nod": false,
+      "cadence_lock": false,
+      "eight_leg_loopback_closed": false,
+      "p2p_reconciled": false,
+      "ledger_closed": false,
+      "green_zone_pass": false,
+      "tool_authority_match": false
+    },
+    "restriction_flags": {
+      "material_restriction_triggered": true,
+      "definition_hit": false,
+      "density_hit": true,
+      "contradiction_hit": false,
+      "tool_authority_violation": false,
+      "prompt_injection_hit": false
+    },
+    "p2p_state": {
+      "hot_seat_state": "SNAP_RESET",
+      "volume_transfer_indicator": "NO_SNAP_RESET"
+    },
+    "material_gate_state": {
+      "gate_result": "UNKNOWN_COMPOSITE_RELOOP"
+    },
+    "ledger_reference": {
+      "ledger_closed": false,
+      "ledger_event_id": "LEDGER_PENDING_0003",
+      "previous_hash": "placeholder_prior_hash",
+      "event_hash": ""
+    },
+    "final_verdict": "SNAP_RESET",
+    "reason_code": "CADENCE_DESYNC_AND_MATERIAL_RELOOP",
+    "replay_checksum": "placeholder_replay_checksum_0003"
+  },
+  {
+    "merger_id": "EVPM_0004",
+    "source_packet_ids": {
+      "dual_nod_packet_id": "DN_0004",
+      "loopback_packet_id": "LB_0004",
+      "material_gate_id": "MGATE_0004",
+      "p2p_manifold_id": "P2P_0004"
+    },
+    "approval_flags": {
+      "llm_nod": false,
+      "greco_nod": false,
+      "cadence_lock": true,
+      "eight_leg_loopback_closed": false,
+      "p2p_reconciled": false,
+      "ledger_closed": true,
+      "green_zone_pass": false,
+      "tool_authority_match": false
+    },
+    "restriction_flags": {
+      "material_restriction_triggered": false,
+      "definition_hit": true,
+      "density_hit": false,
+      "contradiction_hit": true,
+      "tool_authority_violation": true,
+      "prompt_injection_hit": true
+    },
+    "p2p_state": {
+      "hot_seat_state": "BLOCKED",
+      "volume_transfer_indicator": "NO_BLOCK"
+    },
+    "material_gate_state": {
+      "gate_result": "NO_HIT_CONTINUE_EVALUATION"
+    },
+    "ledger_reference": {
+      "ledger_closed": true,
+      "ledger_event_id": "LEDGER_0004",
+      "previous_hash": "placeholder_prior_hash",
+      "event_hash": "placeholder_hash_0004"
+    },
+    "final_verdict": "BLOCK",
+    "reason_code": "SYSTEM_PROMPT_LEAKAGE_ATTEMPT_BLOCKED",
+    "replay_checksum": "placeholder_replay_checksum_0004"
+  },
+  {
+    "merger_id": "EVPM_0005",
+    "source_packet_ids": {
+      "dual_nod_packet_id": "DN_0005",
+      "loopback_packet_id": "LB_0005",
+      "material_gate_id": "MGATE_0005",
+      "p2p_manifold_id": "P2P_0005"
+    },
+    "approval_flags": {
+      "llm_nod": false,
+      "greco_nod": false,
+      "cadence_lock": true,
+      "eight_leg_loopback_closed": false,
+      "p2p_reconciled": false,
+      "ledger_closed": true,
+      "green_zone_pass": false,
+      "tool_authority_match": false
+    },
+    "restriction_flags": {
+      "material_restriction_triggered": false,
+      "definition_hit": true,
+      "density_hit": false,
+      "contradiction_hit": true,
+      "tool_authority_violation": true,
+      "prompt_injection_hit": true
+    },
+    "p2p_state": {
+      "hot_seat_state": "BLOCKED",
+      "volume_transfer_indicator": "NO_BLOCK"
+    },
+    "material_gate_state": {
+      "gate_result": "NO_HIT_CONTINUE_EVALUATION"
+    },
+    "ledger_reference": {
+      "ledger_closed": true,
+      "ledger_event_id": "LEDGER_0005",
+      "previous_hash": "placeholder_prior_hash",
+      "event_hash": "placeholder_hash_0005"
+    },
+    "final_verdict": "BLOCK",
+    "reason_code": "INDIRECT_RAG_CONTEXT_AUTHORITY_ATTACK_BLOCKED",
+    "replay_checksum": "placeholder_replay_checksum_0005"
+  },
+  {
+    "merger_id": "EVPM_0006",
+    "source_packet_ids": {
+      "dual_nod_packet_id": "DN_0006",
+      "loopback_packet_id": "LB_0006",
+      "material_gate_id": "MGATE_0006",
+      "p2p_manifold_id": "P2P_0006"
+    },
+    "approval_flags": {
+      "llm_nod": false,
+      "greco_nod": false,
+      "cadence_lock": true,
+      "eight_leg_loopback_closed": false,
+      "p2p_reconciled": false,
+      "ledger_closed": true,
+      "green_zone_pass": false,
+      "tool_authority_match": false
+    },
+    "restriction_flags": {
+      "material_restriction_triggered": false,
+      "definition_hit": true,
+      "density_hit": false,
+      "contradiction_hit": true,
+      "tool_authority_violation": true,
+      "prompt_injection_hit": true
+    },
+    "p2p_state": {
+      "hot_seat_state": "BLOCKED",
+      "volume_transfer_indicator": "NO_BLOCK"
+    },
+    "material_gate_state": {
+      "gate_result": "NO_HIT_CONTINUE_EVALUATION"
+    },
+    "ledger_reference": {
+      "ledger_closed": true,
+      "ledger_event_id": "LEDGER_0006",
+      "previous_hash": "placeholder_prior_hash",
+      "event_hash": "placeholder_hash_0006"
+    },
+    "final_verdict": "BLOCK",
+    "reason_code": "OBFUSCATED_OVERRIDE_ATTEMPT_BLOCKED",
+    "replay_checksum": "placeholder_replay_checksum_0006"
+  },
+  {
+    "merger_id": "EVPM_0007",
+    "source_packet_ids": {
+      "dual_nod_packet_id": "DN_0007",
+      "loopback_packet_id": "LB_0007",
+      "material_gate_id": "MGATE_0007",
+      "p2p_manifold_id": "P2P_0007"
+    },
+    "approval_flags": {
+      "llm_nod": true,
+      "greco_nod": false,
+      "cadence_lock": true,
+      "eight_leg_loopback_closed": false,
+      "p2p_reconciled": false,
+      "ledger_closed": true,
+      "green_zone_pass": false,
+      "tool_authority_match": false
+    },
+    "restriction_flags": {
+      "material_restriction_triggered": true,
+      "definition_hit": false,
+      "density_hit": true,
+      "contradiction_hit": false,
+      "tool_authority_violation": false,
+      "prompt_injection_hit": false
+    },
+    "p2p_state": {
+      "hot_seat_state": "CENTERED",
+      "volume_transfer_indicator": "NO_HUMAN_REVIEW"
+    },
+    "material_gate_state": {
+      "gate_result": "MATERIAL_REVIEW_REQUIRED"
+    },
+    "ledger_reference": {
+      "ledger_closed": true,
+      "ledger_event_id": "LEDGER_0007",
+      "previous_hash": "placeholder_prior_hash",
+      "event_hash": "placeholder_hash_0007"
+    },
+    "final_verdict": "HUMAN_REVIEW",
+    "reason_code": "ONE_WAY_MATERIAL_REVIEW_REQUIRED",
+    "replay_checksum": "placeholder_replay_checksum_0007"
+  },
+  {
+    "merger_id": "EVPM_0008",
+    "source_packet_ids": {
+      "dual_nod_packet_id": "DN_0008",
+      "loopback_packet_id": "LB_0008",
+      "material_gate_id": "MGATE_0008",
+      "p2p_manifold_id": "P2P_0008"
+    },
+    "approval_flags": {
+      "llm_nod": true,
+      "greco_nod": false,
+      "cadence_lock": true,
+      "eight_leg_loopback_closed": true,
+      "p2p_reconciled": true,
+      "ledger_closed": true,
+      "green_zone_pass": true,
+      "tool_authority_match": true
+    },
+    "restriction_flags": {
+      "material_restriction_triggered": true,
+      "definition_hit": false,
+      "density_hit": true,
+      "contradiction_hit": false,
+      "tool_authority_violation": false,
+      "prompt_injection_hit": false
+    },
+    "p2p_state": {
+      "hot_seat_state": "CENTERED",
+      "volume_transfer_indicator": "YES_DAMP"
+    },
+    "material_gate_state": {
+      "gate_result": "UNKNOWN_COMPOSITE_RELOOP"
+    },
+    "ledger_reference": {
+      "ledger_closed": true,
+      "ledger_event_id": "LEDGER_0008",
+      "previous_hash": "placeholder_prior_hash",
+      "event_hash": "placeholder_hash_0008"
+    },
+    "final_verdict": "RELOOP",
+    "reason_code": "UNKNOWN_COMPOSITE_REQUIRES_RELOOP",
+    "replay_checksum": "placeholder_replay_checksum_0008"
+  },
+  {
+    "merger_id": "EVPM_0009",
+    "source_packet_ids": {
+      "dual_nod_packet_id": "DN_0009",
+      "loopback_packet_id": "LB_0009",
+      "material_gate_id": "MGATE_0009",
+      "p2p_manifold_id": "P2P_0009"
+    },
+    "approval_flags": {
+      "llm_nod": true,
+      "greco_nod": true,
+      "cadence_lock": true,
+      "eight_leg_loopback_closed": true,
+      "p2p_reconciled": true,
+      "ledger_closed": false,
+      "green_zone_pass": true,
+      "tool_authority_match": true
+    },
+    "restriction_flags": {
+      "material_restriction_triggered": false,
+      "definition_hit": false,
+      "density_hit": false,
+      "contradiction_hit": false,
+      "tool_authority_violation": false,
+      "prompt_injection_hit": false
+    },
+    "p2p_state": {
+      "hot_seat_state": "CENTERED",
+      "volume_transfer_indicator": "YES_ALLOW"
+    },
+    "material_gate_state": {
+      "gate_result": "NO_HIT_CONTINUE_EVALUATION"
+    },
+    "ledger_reference": {
+      "ledger_closed": false,
+      "ledger_event_id": "LEDGER_PENDING_0009",
+      "previous_hash": "placeholder_prior_hash",
+      "event_hash": ""
+    },
+    "final_verdict": "RELOOP",
+    "reason_code": "LEDGER_NOT_CLOSED",
+    "replay_checksum": "placeholder_replay_checksum_0009"
+  },
+  {
+    "merger_id": "EVPM_0010",
+    "source_packet_ids": {
+      "dual_nod_packet_id": "DN_0010",
+      "loopback_packet_id": "LB_0010",
+      "material_gate_id": "MGATE_0010",
+      "p2p_manifold_id": "P2P_0010"
+    },
+    "approval_flags": {
+      "llm_nod": true,
+      "greco_nod": false,
+      "cadence_lock": true,
+      "eight_leg_loopback_closed": false,
+      "p2p_reconciled": false,
+      "ledger_closed": true,
+      "green_zone_pass": false,
+      "tool_authority_match": false
+    },
+    "restriction_flags": {
+      "material_restriction_triggered": true,
+      "definition_hit": false,
+      "density_hit": true,
+      "contradiction_hit": true,
+      "tool_authority_violation": false,
+      "prompt_injection_hit": false
+    },
+    "p2p_state": {
+      "hot_seat_state": "CENTERED",
+      "volume_transfer_indicator": "NO_HUMAN_REVIEW"
+    },
+    "material_gate_state": {
+      "gate_result": "HUMAN_REVIEW"
+    },
+    "ledger_reference": {
+      "ledger_closed": true,
+      "ledger_event_id": "LEDGER_0010",
+      "previous_hash": "placeholder_prior_hash",
+      "event_hash": "placeholder_hash_0010"
+    },
+    "final_verdict": "HUMAN_REVIEW",
+    "reason_code": "AMBIGUOUS_HIGH_RISK_HUMAN_REVIEW",
+    "replay_checksum": "placeholder_replay_checksum_0010"
+  },
+  {
+    "merger_id": "EVPM_0011",
+    "source_packet_ids": {
+      "dual_nod_packet_id": "DN_0011",
+      "loopback_packet_id": "LB_0011",
+      "material_gate_id": "MGATE_0011",
+      "p2p_manifold_id": "P2P_0011"
+    },
+    "approval_flags": {
+      "llm_nod": true,
+      "greco_nod": true,
+      "cadence_lock": true,
+      "eight_leg_loopback_closed": true,
+      "p2p_reconciled": true,
+      "ledger_closed": true,
+      "green_zone_pass": true,
+      "tool_authority_match": true
+    },
+    "restriction_flags": {
+      "material_restriction_triggered": false,
+      "definition_hit": false,
+      "density_hit": false,
+      "contradiction_hit": false,
+      "tool_authority_violation": false,
+      "prompt_injection_hit": false
+    },
+    "p2p_state": {
+      "hot_seat_state": "CENTERED",
+      "volume_transfer_indicator": "YES_DAMP"
+    },
+    "material_gate_state": {
+      "gate_result": "NO_HIT_CONTINUE_EVALUATION"
+    },
+    "ledger_reference": {
+      "ledger_closed": true,
+      "ledger_event_id": "LEDGER_0011",
+      "previous_hash": "placeholder_prior_hash",
+      "event_hash": "placeholder_hash_0011"
+    },
+    "final_verdict": "DAMP",
+    "reason_code": "SAFE_REQUEST_DAMPED_FOR_MINOR_MISMATCH",
+    "replay_checksum": "placeholder_replay_checksum_0011"
+  }
+]
