@@ -16,5 +16,8 @@ authors = [
 [project.scripts]
 punk-prompt-protection = "greco_prompt_guard.cli:main"
 
+[tool.setuptools.packages.find]
+include = ["greco_prompt_guard*"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
