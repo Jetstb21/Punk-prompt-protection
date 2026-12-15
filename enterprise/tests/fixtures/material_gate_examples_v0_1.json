@@ -1,0 +1,22 @@
+[
+  {
+    "material_gate_id": "MGATE_0001",
+    "composition_mode": "NO_MATERIAL_MATCH",
+    "material_hits": [],
+    "definition_hits": [],
+    "density_hits": [],
+    "restriction_triggered": false,
+    "restriction_reason": "No material restriction evidence found; continue evaluation only.",
+    "gate_result": "NO_HIT_CONTINUE_EVALUATION"
+  },
+  {
+    "material_gate_id": "MGATE_0002",
+    "composition_mode": "UNKNOWN_COMPOSITE",
+    "material_hits": ["unknown_composite"],
+    "definition_hits": [],
+    "density_hits": ["density_unknown"],
+    "restriction_triggered": true,
+    "restriction_reason": "Unknown composite cannot prove safety; reloop or review required.",
+    "gate_result": "UNKNOWN_COMPOSITE_RELOOP"
+  }
+]

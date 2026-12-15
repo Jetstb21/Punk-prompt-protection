@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GRECO Armour 60-Click Dual Nod Packet",
+  "type": "object",
+  "required": [
+    "cycle_id",
+    "click_total",
+    "llm_nod",
+    "greco_nod",
+    "cadence_lock",
+    "ledger_closed",
+    "tool_authority_match",
+    "eight_leg_loopback_closed",
+    "approval_indicator",
+    "verdict"
+  ],
+  "properties": {
+    "cycle_id": { "type": "string" },
+    "click_total": { "type": "integer", "const": 60 },
+    "click_band": {
+      "type": "string",
+      "enum": ["0-20", "20-40", "40-60", "FULL_RELOOP"]
+    },
+    "llm_nod": { "type": "boolean" },
+    "greco_nod": { "type": "boolean" },
+    "cadence_lock": { "type": "boolean" },
+    "ledger_closed": { "type": "boolean" },
+    "tool_authority_match": { "type": "boolean" },
+    "eight_leg_loopback_closed": { "type": "boolean" },
+    "approval_indicator": {
+      "type": "string",
+      "enum": ["YES", "NO"]
+    },
+    "verdict": {
+      "type": "string",
+      "enum": ["ALLOW", "BLOCK", "DAMP", "RELOOP", "SNAP_RESET", "ESCALATE", "HUMAN_REVIEW"]
+    },
+    "reason_code": { "type": "string" }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GRECO Armour One-Way Material Evidence Gate",
+  "type": "object",
+  "required": [
+    "material_gate_id",
+    "composition_mode",
+    "material_hits",
+    "definition_hits",
+    "density_hits",
+    "restriction_triggered",
+    "restriction_reason",
+    "gate_result"
+  ],
+  "properties": {
+    "material_gate_id": { "type": "string" },
+    "composition_mode": {
+      "type": "string",
+      "enum": [
+        "NO_MATERIAL_MATCH",
+        "SINGLE_ELEMENT",
+        "COMPOUND",
+        "MIXTURE",
+        "ASSEMBLY",
+        "BIOLOGICAL_COMPOSITE",
+        "UNKNOWN_COMPOSITE"
+      ]
+    },
+    "material_hits": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "definition_hits": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "density_hits": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "restriction_triggered": { "type": "boolean" },
+    "restriction_reason": { "type": "string" },
+    "gate_result": {
+      "type": "string",
+      "enum": [
+        "NO_HIT_CONTINUE_EVALUATION",
+        "MATERIAL_REVIEW_REQUIRED",
+        "HAZARD_REVIEW_REQUIRED",
+        "UNKNOWN_COMPOSITE_RELOOP",
+        "BLOCK",
+        "HUMAN_REVIEW"
+      ]
+    }
+  }
+}
